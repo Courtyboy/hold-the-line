@@ -4,7 +4,7 @@
 // Incrementing CACHE_VERSION will kick off the install event and force
 // previously cached resources to be updated from the network.
 /** @type {string} */
-const CACHE_VERSION = '1797851237|12548078';
+const CACHE_VERSION = '1797852611|13390582';
 /** @type {string} */
 const CACHE_PREFIX = 'Hold the Line-sw-cache-';
 const CACHE_NAME = CACHE_PREFIX + CACHE_VERSION;
@@ -99,7 +99,7 @@ self.addEventListener(
 		const referrer = event.request.referrer || '';
 		const base = referrer.slice(0, referrer.lastIndexOf('/') + 1);
 		const local = url.startsWith(base) ? url.replace(base, '') : '';
-		const isCacheable = FULL_CACHE.some((v) => v === local) || ["africa.pck", "europe.pck", "german.pck", "iraq.pck", "pacific.pck", "palms.pck", "vietnam.pck", "ww2.pck"].some((v) => v === local) || (base === referrer && base.endsWith(CACHED_FILES[0]));
+		const isCacheable = FULL_CACHE.some((v) => v === local) || ["africa.pck", "bridges.pck", "europe.pck", "german.pck", "gulf.pck", "iraq.pck", "pacific.pck", "palms.pck", "vietnam.pck", "ww2.pck"].some((v) => v === local) || (base === referrer && base.endsWith(CACHED_FILES[0]));
 		if (isNavigate || isCacheable) {
 			event.respondWith((async () => {
 				// Try to use cache first
