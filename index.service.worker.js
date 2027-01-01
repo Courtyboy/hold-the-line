@@ -4,7 +4,7 @@
 // Incrementing CACHE_VERSION will kick off the install event and force
 // previously cached resources to be updated from the network.
 /** @type {string} */
-const CACHE_VERSION = '1798835318|20648642';
+const CACHE_VERSION = '1798837017|13176304';
 /** @type {string} */
 const CACHE_PREFIX = 'Base Under Fire-sw-cache-';
 const CACHE_NAME = CACHE_PREFIX + CACHE_VERSION;
